@@ -1,5 +1,5 @@
 name: cuticents
-description: "CutiCents - Travel Budget Planner & Bill Splitter"
+description: "CutiCents - Your Complete Travel Companion for Trip Planning, Budget Management & Bill Splitting"
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -17,6 +17,16 @@ dependencies:
 
   # Utilities
   uuid: ^4.5.1
+  http: ^1.1.0
+  csv: ^6.0.0
+  google_generative_ai: ^0.4.3
+
+  # Google Maps
+  google_maps_flutter: ^2.5.0
+
+  # Firebase
+  firebase_core: ^3.9.0
+  cloud_firestore: ^5.6.0
 
 dev_dependencies:
   flutter_test:
@@ -25,3 +35,8 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  assets:
+    - assets/dataset/places.csv
+    - assets/dataset/hotels.csv
+    - assets/dataset/restaurants.csv

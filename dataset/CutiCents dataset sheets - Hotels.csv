@@ -1,0 +1,178 @@
+Numbering,State,Hotel Name,Nearby Spots,Price Class
+1,Kuala Lumpur,Park Hyatt Kuala Lumpur,Merdeka 118; Central Market,Luxury
+2,Kuala Lumpur,Waldorf Astoria Kuala Lumpur,Pavilion Bukit Bintang; KLCC,Luxury
+3,Kuala Lumpur,"Mandarin Oriental, Kuala Lumpur",Petronas Twin Towers; Saloma Link,Luxury
+4,Kuala Lumpur,Four Seasons Hotel Kuala Lumpur,Petronas Twin Towers; KLCC Park,Luxury
+5,Kuala Lumpur,W Kuala Lumpur,Saloma Link Bridge; Petronas Twin Towers,Luxury
+6,Kuala Lumpur,Banyan Tree Kuala Lumpur,Pavilion Bukit Bintang; KLCC Park; Saloma Link Bridge,Luxury
+7,Kuala Lumpur,EQ Kuala Lumpur,Pavilion Bukit Bintang; Jalan Alor,Luxury
+8,Kuala Lumpur,Traders Hotel Kuala Lumpur,Petronas Twin Towers; Pavilion,Middle Class
+9,Kuala Lumpur,The Chow Kit - an Ormond Hotel,Merdeka 118; Saloma Link; KL Tower; Batu Caves ,Middle Class
+10,Kuala Lumpur,Hotel Indigo KL on the Park,KL Forest Eco Park; KL Tower,Middle Class
+11,Kuala Lumpur,Santa Grand Signature KL,KL Tower; KL Forest Eco Park,Middle Class
+12,Kuala Lumpur,Journal Hotel Bukit Bintang,Jalan Alor; Pavilion,Middle Class
+13,Kuala Lumpur,MoMo's Kuala Lumpur,KL Tower; Saloma Link; Pavilion Bukit Bintang; Jalan Alor,Budget
+14,Kuala Lumpur,Holiday Inn Express KL City Centre,Bukit Bintang; Pavilion,Budget
+15,Kuala Lumpur,Travelodge Chinatown,Central Market; Merdeka 118,Budget
+16,Kuala Lumpur,Hotel 99 Kuala Lumpur City,KL Tower; Central Market,Budget
+17,Kuala Lumpur,The Concept Hotel - Batu Caves,Batu Caves,Budget
+18,Selangor,Sunway Resort Hotel,Sunway Lagoon,Luxury
+19,Selangor,Mardhiyyah Hotel and Suites,Blue Mosque (Shah Alam),Luxury
+20,Selangor,Mövenpick Hotel KLIA,Mitsui Outlet Park,Luxury
+21,Selangor,Hilton Petaling Jaya,Sunway Lagoon; Blue Mosque (Shah Alam); Mid-point to KL sites,Luxury
+22,Selangor,MayaBay Residence (Sleepy Bear),SplashMania; Skyline Luge,Middle Class
+23,Selangor,Mercure Kuala Lumpur Glenmarie,Blue Mosque (Shah Alam); Sunway Lagoon; Sultan Abdul Aziz Shah Airport,Middle Class
+24,Selangor,Best Western i-City Shah Alam,Blue Mosque (Shah Alam); Mitsui Outlet Park (via highway); Sekinchan,Middle Class
+25,Selangor,Sunway Pyramid Hotel,Sunway Lagoon,Middle Class
+26,Selangor,Concorde Hotel Shah Alam,Blue Mosque (Shah Alam),Middle Class
+27,Selangor,Vi Boutique Hotel,Sky Mirror; Fireflies,Middle Class
+28,Selangor,ibis Styles Sepang KLIA,Mitsui Outlet Park,Middle Class
+29,Selangor,Villa Chee,Sekinchan Paddy Fields,Middle Class
+30,Selangor,Hotel Le-Shore,Sky Mirror; Fireflies,Budget
+31,Selangor,Tune Hotel KLIA-KLIA2,Mitsui Outlet Park,Budget
+32,Selangor,A Plus Boutique Hotel,Sekinchan Paddy Fields,Budget
+33,Selangor,Hotel Mawar Inn,SplashMania; Skyline Luge,Budget
+34,Penang,The Millen Penang (Autograph Collection),George Town Heritage; Gurney Drive,Luxury
+35,Penang,Eastern & Oriental (E&O) Hotel,George Town Street Art; Blue Mansion,Luxury
+36,Penang,Seven Terraces,George Town Street Art; Blue Mansion,Luxury
+37,Penang,G Hotel Gurney,Gurney Drive; George Town Street Art; Blue Mansion; Penang Hill,Luxury
+38,Penang,The Edison George Town,George Town Street Art; Blue Mansion; Clan Jetties; Penang Hill,Luxury
+39,Penang,Angsana Teluk Bahang,Escape Penang; Entopia; National Park,Luxury
+40,Penang,Shangri-La Rasa Sayang,Batu Ferringhi; Tropical Spice Garden,Luxury
+41,Penang,Royale Chulan Penang,Clan Jetties; George Town Street Art; Blue Mansion; Ferry Terminal,Middle Class
+42,Penang,M Social Resort Penang,Tanjung Bungah; George Town,Middle Class
+43,Penang,The Wembley – St Giles,George Town Street Art; Clan Jetties,Middle Class
+44,Penang,Bayview Beach Resort,Batu Ferringhi; Tropical Spice Garden,Middle Class
+45,Penang,Areca Hotel Penang,George Town Street Art; Blue Mansion,Middle Class
+46,Penang,Armenian Street Heritage Hotel,George Town Street Art; Clan Jetties,Budget
+47,Penang,Roomies Suites,Batu Ferringhi Beach,Budget
+48,Perak,Weil Hotel Ipoh,Ipoh Old Town,Luxury
+49,Perak,The Haven All Suite Resort,Lost World of Tambun; Kek Look Tong; Gua Tempurung,Luxury
+50,Perak,The Banjaran Hotsprings Retreat,Lost World of Tambun; Kek Look Tong,Luxury
+51,Perak,AC Hotel by Marriott Ipoh,Ipoh Old Town; Caves,Middle Class
+52,Perak,Impiana Hotel Ipoh,Ipoh Old Town; Kek Look Tong; Perak Tong; Lost World of Tambun,Middle Class
+53,Perak,Bedrock Hotel Ipoh,Ipoh Old Town; Concubine Lane; Heritage Walk,Middle Class
+54,Perak,M Boutique Hotel,Ipoh Old Town,Middle Class
+55,Perak,Sunway Lost World Hotel,Lost World of Tambun,Middle Class
+56,Perak,Novotel Taiping,Taiping Lake Gardens,Middle Class
+57,Perak,French Hotel,Ipoh Old Town,Budget
+58,Perak,Sojourn Beds & Cafe,Taiping Lake Gardens,Budget
+59,Johor,"Mandarin Oriental, Desaru Coast",Desaru Waterpark; Coast,Luxury
+60,Johor,Legoland Malaysia Hotel,Legoland Malaysia,Luxury
+61,Johor,Amari Johor Bahru,Tan Hiok Nee Street; Mosque,Luxury
+62,Johor,Anantara Desaru Coast,Desaru Coast Adventure Waterpark,Luxury
+63,Johor,DoubleTree by Hilton Johor Bahru,Tan Hiok Nee Street; Sultan Abu Bakar Mosque; JB Sentral Hub,Luxury
+64,Johor,Hard Rock Hotel Desaru Coast,Desaru Coast Adventure Waterpark,Luxury
+65,Johor,"Capri by Fraser, Johor Bahru",Tan Hiok Nee Street; Sultan Abu Bakar Mosque; Causeway Link,Middle Class
+66,Johor,Trove Johor Bahru,Sultan Abu Bakar Mosque; Tan Hiok Nee Street; Mid Valley Southkey,Middle Class
+67,Johor,Holiday Inn JB City Centre,Tan Hiok Nee Street; Mosque,Middle Class
+68,Johor,Somerset Medini,Legoland Malaysia,Middle Class
+69,Johor,Tune Hotel Danga Bay,Sultan Abu Bakar Mosque,Budget
+70,Johor,Tiara Desaru Seaview,Desaru Coast,Budget
+71,Melaka,Courtyard by Marriott Melaka,Jonker Walk; A Famosa; The Stadthuys; Melaka River Cruise,Luxury
+72,Melaka,Casa del Rio Melaka,Jonker Walk; A Famosa; River Cruise,Luxury
+73,Melaka,The Majestic Malacca,Jonker Walk; The Stadthuys,Luxury
+74,Melaka,Ames Hotel,Melaka Zoo,Luxury
+75,Melaka,Hatten Hotel Melaka,A Famosa; The Stadthuys; Encore Melaka,Middle Class
+76,Melaka,Ibis Melaka,Jonker Walk; The Stadthuys; Melaka River Cruise; A Famosa,Middle Class
+77,Melaka,Swiss-Garden Melaka,River Cruise; Jonker Walk,Middle Class
+78,Melaka,Layang Layang Guest House,Jonker Walk; The Stadthuys,Budget
+79,Melaka,J-Hotel Melaka,Encore Melaka; Straits Mosque,Budget
+80,Pahang,Cameron Highlands Resort,Cameron Highlands Tea Plantations,Luxury
+81,Pahang,Grand Ion Delemen Hotel,Genting SkyWorlds; Colmar Tropicale; Strawberry Farms,Luxury
+82,Pahang,Crockfords Resorts World Genting,Genting SkyWorlds; Colmar Tropicale,Luxury
+83,Pahang,Copthorne Hotel Cameron Highlands,Cameron Highlands Tea Plantations; Mossy Forest; Night Market,Middle Class
+84,Pahang,Resorts World Genting – SkyWorlds Hotel,Genting SkyWorlds,Middle Class
+85,Pahang,Heritage Hotel Cameron,Cameron Highlands Tea Plantations,Middle Class
+86,Pahang,Mutiara Taman Negara,Taman Negara National Park,Middle Class
+87,Pahang,First World Hotel,Genting SkyWorlds,Budget
+88,Pahang,Snooze Too Hotel,Cameron Highlands Tea Plantations,Budget
+89,Kedah,The Datai Langkawi,Kilim Karst; SkyBridge,Luxury
+90,Kedah,Pelangi Beach Resort & Spa,Langkawi SkyBridge,Luxury
+91,Kedah,Holiday Villa Beach Resort Langkawi,Langkawi SkyBridge; Pantai Cenang; Kilim Karst,Middle Class
+92,Kedah,Aloft Langkawi Pantai Tengah,Langkawi SkyBridge; Underwater World; Kilim Karst,Middle Class
+93,Kedah,Mercure Langkawi Pantai Cenang,Langkawi SkyBridge,Middle Class
+94,Kedah,Royale Signature Hotel,Zahir Mosque; Alor Setar Tower,Middle Class
+95,Kedah,Malibest Resort,Langkawi SkyBridge,Budget
+96,Kedah,Hotel Fuller Alor Setar,Alor Setar Tower; Paddy Museum,Budget
+97,Terengganu,Tanjong Jara Resort,Perhentian Islands (via Dungun); Batu Buruk Beach; Drawbridge,Luxury
+98,Terengganu,The Taaras Beach & Spa Resort,Redang Island,Luxury
+99,Terengganu,BuBu Villa,Perhentian Islands,Luxury
+100,Terengganu,Duyong Marina & Resort,Crystal Mosque; Drawbridge; Pasar Payang,Luxury
+101,Terengganu,Perhentian Island Resort,Perhentian Islands,Middle Class
+102,Terengganu,Paya Bunga Hotel Terengganu,Drawbridge; Pasar Payang; Crystal Mosque; Batu Buruk Beach,Middle Class
+103,Terengganu,Laguna Redang Island Resort,Redang Island,Middle Class
+104,Terengganu,Grand Puteri Hotel,Pasar Payang; Islamic Civilization Park,Middle Class
+105,Terengganu,DJ Citi Inn Hotel,Drawbridge; Batu Buruk Beach,Budget
+106,Kelantan,Perdana Kota Bharu,Siti Khadijah Market; Istana Jahar,Luxury
+107,Kelantan,Grand Renai Hotel,Siti Khadijah Market; Istana Jahar,Middle Class
+108,Kelantan,Tune Hotel Kota Bharu,Siti Khadijah Market,Budget
+109,Negeri Sembilan,Lexis Hibiscus Port Dickson,Port Dickson Beaches; Blue Lagoon,Luxury
+110,Negeri Sembilan,Avillion Port Dickson,Port Dickson Beaches; Army Museum,Luxury
+111,Negeri Sembilan,Thistle Port Dickson Resort,Port Dickson Beaches,Middle Class
+112,Negeri Sembilan,Glory Beach Resort,Port Dickson Beaches,Budget
+113,Sarawak,Sheraton Kuching Hotel,Kuching Waterfront; Borneo Museum,Luxury
+114,Sarawak,Mulu Marriott Resort & Spa,Gunung Mulu National Park,Luxury
+115,Sarawak,Pullman Kuching,Kuching Waterfront; Darul Hana Bridge,Luxury
+116,Sarawak,Grand Margherita Hotel,Kuching Waterfront; Darul Hana Bridge; Borneo Cultures Museum,Middle Class
+117,Sarawak,Imperial Hotel Kuching,Borneo Cultures Museum; Kuching Waterfront; Sarawak Cultural Village,Middle Class
+118,Sarawak,The Waterfront Hotel Kuching,Kuching Waterfront; Borneo Cultures,Middle Class
+119,Sarawak,Kuching Waterfront Lodge,Kuching Waterfront,Budget
+120,Sabah,Hyatt Centric Kota Kinabalu,Jesselton Point; Gaya Street,Luxury
+121,Sabah,Shangri-La Tanjung Aru,Tanjung Aru Beach,Luxury
+122,Sabah,The Magellan Sutera Resort,Jesselton Point; Tanjung Aru Beach; Gaya Street; Island Hopping,Luxury
+123,Sabah,Sutera Sanctuary Lodges,Mount Kinabalu,Luxury
+124,Sabah,Grandis Hotels and Resorts,Jesselton Point (Island Hub); Gaya Street; Tanjung Aru Beach,Middle Class
+125,Sabah,Kinabalu Pine Resort,Kundasang Desa Dairy Farm,Middle Class
+126,Sabah,Mile 36 Lodge,Kundasang Desa Dairy Farm,Budget
+127,Sabah,Hotel Sixty3,Mari Mari Cultural Village,Budget
+128,Perlis,Putra Brasmana Hotel,Al-Hussain Mosque; Kuala Perlis,Middle Class
+129,Perlis,Hotel Seri Malaysia Kangar,Wang Kelian; Gua Kelam; Timah Tasoh,Budget
+130,Putrajaya,Le Méridien Putrajaya,Putra Mosque; Lake Cruise,Luxury
+131,Putrajaya,Pulse Grande Hotel,Putrajaya Lake Cruise; Millennium,Luxury
+132,Putrajaya,Zenith Putrajaya,Putra Mosque; Seri Wawasan Bridge,Middle Class
+133,Labuan,Dorsett Grand Labuan,War Cemetery; Financial Park,Luxury
+134,Labuan,Tiara Labuan Hotel,Marine Park; Peace Park,Middle Class
+135,Labuan,Hotel Labuan Point,Chimney Museum; Bird Park,Budget
+136,Kedah,Malibest Resort,Langkawi SkyBridge,Budget
+137,Kedah,Royale Signature Hotel,Zahir Mosque; Alor Setar Tower,Middle Class
+138,Kedah,Hotel Fuller Alor Setar,Zahir Mosque; Alor Setar Tower; Paddy Museum,Budget
+139,Terengganu,The Taaras Beach & Spa Resort,Redang Island,Luxury
+140,Terengganu,Laguna Redang Island Resort,Redang Island,Middle Class
+141,Terengganu,BuBu Villa,Perhentian Islands,Luxury
+142,Terengganu,Perhentian Island Resort,Perhentian Islands,Middle Class
+143,Terengganu,Duyong Marina & Resort,Crystal Mosque; Drawbridge; Pasar Payang,Luxury
+144,Terengganu,Grand Puteri Hotel,Pasar Payang; Islamic Civilization Park,Middle Class
+145,Terengganu,DJ Citi Inn Hotel,Drawbridge; Batu Buruk Beach,Budget
+146,Terengganu,Kenyir Eco Resort,Kenyir Lake,Middle Class
+147,Kelantan,Perdana Kota Bharu,Siti Khadijah Market; Istana Jahar,Luxury
+148,Kelantan,Grand Renai Hotel,Siti Khadijah Market; Istana Jahar,Middle Class
+149,Kelantan,H Elite Design Hotel,Pantai Cahaya Bulan,Middle Class
+150,Kelantan,Tune Hotel Kota Bharu,Siti Khadijah Market,Budget
+151,Kelantan,Stong Hill Resort,Gunung Stong State Park,Budget
+152,Negeri Sembilan,Lexis Hibiscus Port Dickson,Port Dickson Beaches; Blue Lagoon,Luxury
+153,Negeri Sembilan,Avillion Port Dickson,Port Dickson Beaches; Army Museum,Luxury
+154,Negeri Sembilan,Thistle Port Dickson Resort,Port Dickson Beaches; Blue Lagoon,Middle Class
+155,Negeri Sembilan,Glory Beach Resort,Port Dickson Beaches,Budget
+156,Negeri Sembilan,Royale Chulan Seremban,Seri Menanti Royal Museum; Masjid Sri Sendayan,Middle Class
+157,Sarawak,Mulu Marriott Resort & Spa,Gunung Mulu National Park,Luxury
+158,Sarawak,Pullman Kuching,Kuching Waterfront; Darul Hana Bridge,Luxury
+159,Sarawak,The Waterfront Hotel Kuching,Kuching Waterfront; Borneo Cultures Museum,Middle Class
+160,Sarawak,Kuching Waterfront Lodge,Kuching Waterfront; Darul Hana Bridge,Budget
+161,Sarawak,Cove 55,Sarawak Cultural Village; Bako National Park,Luxury
+162,Sabah,Sutera Sanctuary Lodges,Mount Kinabalu,Luxury
+163,Sabah,Mile 36 Lodge,Kundasang Desa Dairy Farm,Middle Class
+164,Sabah,Sipadan Kapalai Dive Resort,Sipadan Island,Luxury
+165,Sabah,Shangri-La Tanjung Aru,Tanjung Aru Beach,Luxury
+166,Sabah,Hyatt Centric Kota Kinabalu,Mari Mari Cultural Village; Tanjung Aru Beach,Middle Class
+167,Sabah,Hotel Sixty3,Mari Mari Cultural Village,Budget
+168,Perlis,Putra Brasmana Hotel,Al-Hussain Mosque; Kuala Perlis,Middle Class
+169,Perlis,Hotel Seri Malaysia Kangar,Wang Kelian; Gua Kelam; Timah Tasoh,Budget
+170,Putrajaya,Le Méridien Putrajaya,Putra Mosque; Putrajaya Lake Cruise; Botanical Garden,Luxury
+171,Putrajaya,DoubleTree by Hilton Putrajaya Lakeside,Putra Mosque; Lake Cruise; Millennium Monument; Wetlands Park,Luxury
+172,Putrajaya,Pulse Grande Hotel,Putrajaya Lake Cruise; Millennium Monument,Luxury
+173,Putrajaya,Zenith Putrajaya,Putra Mosque; Seri Wawasan Bridge,Middle Class
+174,Putrajaya,Dorsett Putrajaya,Putrajaya Lake Cruise; Moroccan Pavilion,Middle Class
+175,Labuan,Dorsett Labuan,Labuan War Cemetery; Financial Park Labuan,Luxury
+176,Labuan,Tiara Labuan Hotel,Labuan Marine Park; Peace Park,Middle Class
+177,Labuan,Hotel Labuan Point,Chimney Museum; Labuan Bird Park,Budget

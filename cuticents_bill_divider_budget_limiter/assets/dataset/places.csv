@@ -1,0 +1,134 @@
+Code,State,Place,Category
+1,Kuala Lumpur,Petronas Twin Towers (KLCC),Landmark; Sightseeing
+2,Kuala Lumpur,Batu Caves,Religious; Heritage
+3,Kuala Lumpur,Jalan Alor ,Food; Cultural
+4,Kuala Lumpur,Merdeka 118 ,Landmark; Observation
+5,Kuala Lumpur,Central Market,Heritage; Shopping
+6,Kuala Lumpur,KL Tower ,Landmark; Observation
+7,Kuala Lumpur,Thean Hou Temple,Religious; Cultural
+8,Kuala Lumpur,KL Bird Park,Nature; Educational
+9,Kuala Lumpur,KL Forest Eco Park ,Nature; Adventure
+10,Kuala Lumpur,Saloma Link Bridge,Landmark; Photography
+11,Kuala Lumpur,Pavilion Bukit Bintang,Shopping; Entertainment
+12,Selangor,Sky Mirror (Sasaran),Nature; Photography
+13,Selangor,Mitsui Outlet Park,Shopping; Commercial
+14,Selangor,Sunway Lagoon,Theme Park; Family
+15,Selangor,Sekinchan Paddy Fields,Agrotourism; Nature
+16,Selangor,Blue Mosque (Shah Alam),Religious; Landmark
+17,Selangor,Kuala Selangor Fireflies,Nature; Experience
+18,Selangor,SplashMania Waterpark,Theme Park; Family
+19,Selangor,Kanching Rainforest Waterfall,Nature; Hiking
+20,Selangor,Skyline Luge Kuala Lumpur,Adventure; Family
+21,Selangor,Batu Dam,Nature; Scenic
+22,Penang,George Town Street Art,Heritage; Photography
+23,Penang,Penang Hill (The Habitat),Nature; Scenic
+24,Penang,Kek Lok Si Temple,Religious; Landmark
+25,Penang,Batu Ferringhi Beach,Beach; Water Sports
+26,Penang,Escape Penang,Adventure; Theme Park
+27,Penang,Clan Jetties,Heritage; Cultural
+28,Penang,Entopia Butterfly Farm,Nature; Educational
+29,Penang,Cheong Fatt Tze (Blue Mansion),Heritage; Museum
+30,Penang,Penang National Park,Nature; Family
+31,Penang,Tropical Spice Garden,Nature; Cultural
+32,Perak ,Ipoh Old Town,Heritage; Food
+33,Perak ,Kek Look Tong Cave Temple,Religious; Nature
+34,Perak ,Lost World of Tambun,Theme Park; Hot Springs
+35,Perak ,Taiping Lake Gardens,Nature; Scenic
+36,Perak ,Pangkor Island,Beach; Island
+37,Perak ,Kellie’s Castle,Heritage; Mystery
+38,Perak ,Gua Tempurung,Adventure; Cave Exploring
+39,Perak ,Royal Belum Rainforest,Nature; Wildlife
+40,Johor ,Legoland Malaysia,Theme Park; Family
+41,Johor ,Desaru Coast Adventure Waterpark,Theme Park; Beach
+42,Johor ,Johor Premium Outlets (JPO),Shopping
+43,Johor ,Sultan Abu Bakar State Mosque,Religious; Heritage
+44,Johor ,Rawa Island,Beach; Island
+45,Johor ,Tan Hiok Nee Heritage Street,Heritage; Food
+46,Johor ,Endau-Rompin National Park,Nature; Adventure
+47,Johor ,Putuo Village,Cultural; Photography
+48,Melaka ,Jonker Walk Night Market,Heritage; Food
+49,Melaka ,A Famosa Fort,Heritage; History
+50,Melaka ,Melaka River Cruise,Sightseeing; Cultural
+51,Melaka ,Melaka Straits Mosque,Religious; Landmark
+52,Melaka ,The Stadthuys,Heritage; Museum
+53,Melaka ,Klebang Sand Dunes,Nature; Photography
+54,Melaka ,Encore Melaka,Cultural; Entertainment
+55,Melaka ,Melaka Zoo,Wildlife; Family
+56,Pahang ,Cameron Highlands Tea Plantations,Nature; Agrotourism
+57,Pahang ,Genting SkyWorlds,Theme Park; Entertainment
+58,Pahang ,Tioman Island,Beach; Diving
+59,Pahang ,Taman Negara National Park,Nature; Adventure
+60,Pahang ,Fraser’s Hill,Nature; Relaxation
+61,Pahang ,Rainbow Waterfall (Sungai Lembing),Nature; Adventure
+62,Pahang ,Teluk Cempedak,Beach; Leisure
+63,Pahang ,Colmar Tropicale,Theme Park; Photography
+64,Kedah,Langkawi SkyBridge,Landmark; Adventure
+65,Kedah,Kilim Karst Geoforest Park,Nature; Boat Tour
+66,Kedah,Bujang Valley Archaeological Museum,Heritage; History
+67,Kedah,Zahir Mosque,Religious; Landmark
+68,Kedah,Paddy Museum,Cultural; Educational
+69,Kedah,Gunung Jerai,Nature; Scenic
+70,Kedah,Alor Setar Tower,Landmark; Observation
+71,Kedah,Tree Top Walk Sungai Sedim,Adventure; Nature
+72,Terengganu,Redang Island,Beach; Diving
+73,Terengganu,Perhentian Islands,Beach; Snorkeling
+74,Terengganu,Crystal Mosque,Religious; Landmark
+75,Terengganu,Pasar Payang,Heritage; Shopping
+76,Terengganu,Kuala Terengganu Drawbridge,Landmark; Engineering
+77,Terengganu,Kenyir Lake,Nature; Houseboat
+78,Terengganu,Islamic Civilization Park,Cultural; Landmark
+79,Terengganu,Batu Buruk Beach,Beach; Leisure
+80,Kelantan,Siti Khadijah Market,Heritage; Shopping
+81,Kelantan,Pantai Cahaya Bulan,Beach; Leisure
+82,Kelantan,Wat Phothivihan (Reclining Buddha),Religious; Cultural
+83,Kelantan,Istana Jahar,Heritage; Museum
+84,Kelantan,Gunung Stong State Park,Nature; Waterfall
+85,Kelantan,Jungle Railway (Dabong),Adventure; Experience
+86,Kelantan,Gua Musang Caves,Adventure; Heritage
+87,Kelantan,Kampung Laut Mosque,Religious; Heritage
+88,Negeri Sembilan,Port Dickson Beaches,Beach; Family
+89,Negeri Sembilan,Seri Menanti Royal Museum,Heritage; Architecture
+90,Negeri Sembilan,Army Museum Port Dickson,Heritage; Museum
+91,Negeri Sembilan,Masjid Sri Sendayan,Religious; Landmark
+92,Negeri Sembilan,Gunung Angsi,Nature; Hiking
+93,Negeri Sembilan,Jelita Ostrich Farm,Agrotourism; Wildlife
+94,Negeri Sembilan,Ulu Bendul Recreational Park,Nature; Family
+95,Negeri Sembilan,Blue Lagoon (Port Dickson),Beach; Nature
+96,Sarawak,Gunung Mulu National Park,Nature; UNESCO
+97,Sarawak,Kuching Waterfront,Sightseeing; Landmark
+98,Sarawak,Sarawak Cultural Village,Cultural; Heritage
+99,Sarawak,Bako National Park,Nature; Wildlife
+100,Sarawak,Semenggoh Wildlife Centre,Wildlife; Nature
+101,Sarawak,Borneo Cultures Museum,Museum; Cultural
+102,Sarawak,Niah Caves,Heritage; Nature
+103,Sarawak,Darul Hana Bridge,Landmark; Photography
+104,Sabah ,Mount Kinabalu,Nature; Adventure
+105,Sabah ,Kundasang Desa Dairy Farm,Nature; Agrotourism
+106,Sabah ,Sipadan Island,Beach; Diving
+107,Sabah ,Sepilok Orangutan Rehabilitation Centre,Wildlife; Nature
+108,Sabah ,Mari Mari Cultural Village,Cultural; Heritage
+109,Sabah ,Tanjung Aru Beach,Beach; Sunset View
+110,Sabah ,Kinabatangan River Safari,Wildlife; Nature
+111,Sabah ,Bohey Dulang Island,Nature; Scenic
+112,Perlis ,Wang Kelian Viewpoint,Nature; Scenic
+113,Perlis ,Gua Kelam,Adventure; Nature
+114,Perlis ,Al-Hussain Mosque (Floating Mosque),Religious; Landmark
+115,Perlis ,Timah Tasoh Dam,Nature; Scenic
+116,Perlis ,Perlis Snake & Reptile Farm,Nature; Wildlife
+117,Perlis ,Tasik Melati Recreational Park,Nature; Leisure
+118,Perlis ,Kota Kayang Museum,Heritage; Museum
+119,Perlis ,Perlis Herbal Garden,Nature; Educational
+120,Putrajaya,Putra Mosque,Religious; Landmark
+121,Putrajaya,Putrajaya Botanical Garden,Nature; Garden
+122,Putrajaya,Putrajaya Lake Cruise,Sightseeing; Leisure
+123,Putrajaya,Wetlands Park,Nature; Wildlife
+124,Putrajaya,Millennium Monument,Landmark; History
+125,Putrajaya,Seri Wawasan Bridge,Landmark; Engineering
+126,Putrajaya,Moroccan Pavilion,Cultural; Heritage
+127,Labuan,Labuan War Cemetery,Heritage; History
+128,Labuan,Chimney Museum,Heritage; Museum
+129,Labuan,Labuan Marine Museum,Museum; Nature
+130,Labuan,Labuan Bird Park,Nature; Wildlife
+131,Labuan,Peace Park,Heritage; Landmark
+132,Labuan,Labuan Marine Park,Nature; Diving
+133,Labuan,Financial Park Labuan,Shopping; Commercial

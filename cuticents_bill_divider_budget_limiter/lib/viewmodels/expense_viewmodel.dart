@@ -2,41 +2,16 @@ import 'package:flutter/foundation.dart';
 import '../models/expense.dart';
 import '../models/trip.dart';
 import '../models/category.dart';
+import '../models/logic/debt_calculator.dart';
+import '../models/logic/split_validator.dart';
+import '../models/logic/budget_validator.dart';
 
-/// Represents how much each participant owes for an expense
-class ExpenseShare {
-  final String odorId;
-  final String userId;
-  final String userName;
-  final double amount;
-
-  ExpenseShare({
-    required this.odorId,
-    required this.userId,
-    required this.userName,
-    required this.amount,
-  });
-}
-
-/// Represents a debt settlement between two users
-class DebtSettlement {
-  final String fromUserId;
-  final String fromUserName;
-  final String toUserId;
-  final String toUserName;
-  final double amount;
-  bool isPaid;
-
-  DebtSettlement({
-    required this.fromUserId,
-    required this.fromUserName,
-    required this.toUserId,
-    required this.toUserName,
-    required this.amount,
-    this.isPaid = false,
-  });
-}
-
+/// ViewModel for managing expenses, debts, and budget for a trip.
+/// 
+/// Refactored to delegate business logic to the Model layer classes:
+/// - DebtCalculator
+/// - SplitValidator
+/// - BudgetValidator
 class ExpenseViewModel extends ChangeNotifier {
   List<Expense> _expenses = [];
   Trip? _currentTrip;
@@ -152,20 +127,7 @@ class ExpenseViewModel extends ChangeNotifier {
 
   /// Calculate how much each participant owes for an equal split expense
   List<ExpenseShare> calculateEqualSplit(Expense expense) {
-    if (expense.participantIds.isEmpty) {
-      return [];
-    }
-
-    final shareAmount = expense.amount / expense.participantIds.length;
-
-    return expense.participantIds.map((participantId) {
-      return ExpenseShare(
-        odorId: expense.id,
-        userId: participantId,
-        userName: '', // To be filled by caller with actual user names
-        amount: shareAmount,
-      );
-    }).toList();
+    return SplitValidator.calculateEqualSplit(expense);
   }
 
   /// Validate unequal split amounts add up to total
@@ -174,25 +136,8 @@ class ExpenseViewModel extends ChangeNotifier {
     required double totalAmount,
     required Map<String, double> shares,
   }) {
-    if (shares.isEmpty) {
-      return 'At least one participant must be assigned a share';
-    }
-
-    final totalShares = shares.values.fold(0.0, (sum, amount) => sum + amount);
-
-    // Allow for small floating point differences (within 1 cent)
-    if ((totalShares - totalAmount).abs() > 0.01) {
-      return 'Split amounts (${totalShares.toStringAsFixed(2)}) must equal the total amount (${totalAmount.toStringAsFixed(2)})';
-    }
-
-    // Check for negative amounts
-    for (final entry in shares.entries) {
-      if (entry.value < 0) {
-        return 'Share amounts cannot be negative';
-      }
-    }
-
-    return null; // Valid
+    return SplitValidator.validateUnequalSplit(
+        totalAmount: totalAmount, shares: shares);
   }
 
   /// Calculate expense shares based on split method
@@ -200,111 +145,14 @@ class ExpenseViewModel extends ChangeNotifier {
     Expense expense, {
     Map<String, double>? unequalShares,
   }) {
-    if (expense.splitMethod == SplitMethod.equal) {
-      return calculateEqualSplit(expense);
-    } else {
-      // Unequal split - use provided shares
-      if (unequalShares == null || unequalShares.isEmpty) {
-        return [];
-      }
-
-      return unequalShares.entries.map((entry) {
-        return ExpenseShare(
-          odorId: expense.id,
-          userId: entry.key,
-          userName: '',
-          amount: entry.value,
-        );
-      }).toList();
-    }
+    return SplitValidator.calculateExpenseShares(expense,
+        unequalShares: unequalShares);
   }
 
   /// Calculate all debts for the trip (who owes whom)
   /// This simplifies debts to minimize transactions
   List<DebtSettlement> calculateDebts(Map<String, String> userNames) {
-    if (_expenses.isEmpty) {
-      return [];
-    }
-
-    // Track net balance for each user
-    // Positive = they are owed money, Negative = they owe money
-    final Map<String, double> balances = {};
-
-    for (final expense in _expenses) {
-      final payerId = expense.payerId;
-
-      // Calculate shares for this expense
-      final shares = calculateEqualSplit(expense);
-
-      // Payer paid the full amount, so they are owed by others
-      balances[payerId] = (balances[payerId] ?? 0) + expense.amount;
-
-      // Each participant owes their share
-      for (final share in shares) {
-        balances[share.userId] = (balances[share.userId] ?? 0) - share.amount;
-      }
-    }
-
-    // Simplify debts using the "min-cash flow" algorithm
-    return _simplifyDebts(balances, userNames);
-  }
-
-  /// Simplify debts to minimize number of transactions
-  List<DebtSettlement> _simplifyDebts(
-    Map<String, double> balances,
-    Map<String, String> userNames,
-  ) {
-    final settlements = <DebtSettlement>[];
-
-    // Separate creditors (positive balance) and debtors (negative balance)
-    final creditors = <MapEntry<String, double>>[];
-    final debtors = <MapEntry<String, double>>[];
-
-    for (final entry in balances.entries) {
-      // Round to avoid floating point issues
-      final roundedBalance = double.parse(entry.value.toStringAsFixed(2));
-      if (roundedBalance > 0.01) {
-        creditors.add(MapEntry(entry.key, roundedBalance));
-      } else if (roundedBalance < -0.01) {
-        debtors.add(MapEntry(entry.key, roundedBalance.abs()));
-      }
-    }
-
-    // Sort by amount (largest first) for more efficient settlement
-    creditors.sort((a, b) => b.value.compareTo(a.value));
-    debtors.sort((a, b) => b.value.compareTo(a.value));
-
-    // Match debtors to creditors
-    int i = 0, j = 0;
-    final creditorBalances = creditors.map((e) => e.value).toList();
-    final debtorBalances = debtors.map((e) => e.value).toList();
-
-    while (i < creditors.length && j < debtors.length) {
-      final creditorId = creditors[i].key;
-      final debtorId = debtors[j].key;
-
-      final amount = creditorBalances[i] < debtorBalances[j]
-          ? creditorBalances[i]
-          : debtorBalances[j];
-
-      if (amount > 0.01) {
-        settlements.add(DebtSettlement(
-          fromUserId: debtorId,
-          fromUserName: userNames[debtorId] ?? 'Unknown',
-          toUserId: creditorId,
-          toUserName: userNames[creditorId] ?? 'Unknown',
-          amount: double.parse(amount.toStringAsFixed(2)),
-        ));
-      }
-
-      creditorBalances[i] -= amount;
-      debtorBalances[j] -= amount;
-
-      if (creditorBalances[i] < 0.01) i++;
-      if (debtorBalances[j] < 0.01) j++;
-    }
-
-    return settlements;
+    return DebtCalculator.calculateDebts(_expenses, userNames);
   }
 
   // ============================================================
@@ -313,37 +161,19 @@ class ExpenseViewModel extends ChangeNotifier {
 
   /// Validate if adding an expense would exceed the budget
   void _validateBudget() {
-    if (_currentTrip == null) {
-      _isOverBudget = false;
-      return;
-    }
-    _isOverBudget = totalSpent > _currentTrip!.totalBudget;
+    _isOverBudget = BudgetValidator.isOverBudget(_currentTrip, totalSpent);
   }
 
   /// Check if a new expense would exceed the budget
   bool wouldExceedBudget(double newExpenseAmount) {
-    if (_currentTrip == null) return false;
-    return (totalSpent + newExpenseAmount) > _currentTrip!.totalBudget;
+    return BudgetValidator.wouldExceedBudget(
+        _currentTrip, totalSpent, newExpenseAmount);
   }
 
   /// Get budget warning message if applicable
   String? getBudgetWarning(double newExpenseAmount) {
-    if (_currentTrip == null) return null;
-
-    final newTotal = totalSpent + newExpenseAmount;
-    final budget = _currentTrip!.totalBudget;
-
-    if (newTotal > budget) {
-      final overBy = newTotal - budget;
-      return 'Warning: This expense will exceed your budget by RM ${overBy.toStringAsFixed(2)}';
-    }
-
-    final percentUsed = (newTotal / budget) * 100;
-    if (percentUsed > 90) {
-      return 'Warning: You will have used ${percentUsed.toStringAsFixed(0)}% of your budget';
-    }
-
-    return null;
+    return BudgetValidator.getBudgetWarning(
+        _currentTrip, totalSpent, newExpenseAmount);
   }
 
   // ============================================================
@@ -430,7 +260,8 @@ class ExpenseViewModel extends ChangeNotifier {
     }
 
     // Validate the updated expense
-    if (updatedExpense.splitMethod == SplitMethod.unequal && unequalShares != null) {
+    if (updatedExpense.splitMethod == SplitMethod.unequal &&
+        unequalShares != null) {
       final validationError = validateUnequalSplit(
         totalAmount: updatedExpense.amount,
         shares: unequalShares,

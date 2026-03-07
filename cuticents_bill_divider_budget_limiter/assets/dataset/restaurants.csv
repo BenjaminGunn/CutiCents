@@ -1,0 +1,327 @@
+Numbering,State,Restaurant Name,Nearby Spots,Cuisine,Type,Price Class
+1,Kuala Lumpur,Marini's on 57,Petronas Twin Towers; Saloma Link Bridge; KLCC Park,Italian,Fine Dining,Luxury
+2,Kuala Lumpur,Nobu Kuala Lumpur,Petronas Twin Towers; KLCC Park; Saloma Link Bridge,Japanese,Fine Dining,Luxury
+3,Kuala Lumpur,Dewakan,Petronas Twin Towers; Merdeka 118; Pavilion Bukit Bintang,Malaysian,Fine Dining,Luxury
+4,Kuala Lumpur,Troika Sky Dining,Petronas Twin Towers; Saloma Link Bridge,International,Fine Dining,Luxury
+5,Kuala Lumpur,Horizon Grill @ Banyan Tree,Pavilion Bukit Bintang; Jalan Alor; KLCC Park,Western,Fine Dining,Luxury
+6,Kuala Lumpur,Li Yen,Pavilion Bukit Bintang; Jalan Alor,Chinese,Fine Dining,Luxury
+7,Kuala Lumpur,Taka @ The St. Regis,KL Bird Park; Thean Hou Temple,Japanese,Fine Dining,Luxury
+8,Kuala Lumpur,Atmosphere 360,KL Tower; KL Forest Eco Park,International,Buffet,Luxury
+9,Kuala Lumpur,Madam Kwan's (KLCC),Petronas Twin Towers; KLCC Park,Malaysian,Casual Dining,Middle Class
+10,Kuala Lumpur,Din Tai Fung (Pavilion),Pavilion Bukit Bintang; Jalan Alor,Chinese,Casual Dining,Middle Class
+11,Kuala Lumpur,Merchant's Lane,Central Market; Merdeka 118,Fusion,Cafe,Middle Class
+12,Kuala Lumpur,Chocha Foodstore,Central Market; Merdeka 118,Fusion,Casual Dining,Middle Class
+13,Kuala Lumpur,Manja Old KL,KL Tower; KL Forest Eco Park,Malaysian,Casual Dining,Middle Class
+14,Kuala Lumpur,Bijan Bar & Restaurant,KL Tower; KL Forest Eco Park; Jalan Alor,Malaysian,Casual Dining,Middle Class
+15,Kuala Lumpur,El Cerdo,Jalan Alor; Pavilion Bukit Bintang,Western,Casual Dining,Middle Class
+16,Kuala Lumpur,Hornbill Restaurant,KL Bird Park,Malaysian,Casual Dining,Middle Class
+17,Kuala Lumpur,Southern Rock Seafood,Thean Hou Temple; KL Bird Park,Western,Casual Dining,Middle Class
+18,Kuala Lumpur,Little Penang Kafe,Petronas Twin Towers; KLCC Park,Peranakan,Casual Dining,Middle Class
+19,Kuala Lumpur,Old China Cafe,Central Market; Merdeka 118,Peranakan,Casual Dining,Middle Class
+20,Kuala Lumpur,Betel Leaf,Central Market; Merdeka 118,Indian,Casual Dining,Middle Class
+21,Kuala Lumpur,Wong Ah Wah (WAW),Jalan Alor; Pavilion Bukit Bintang,Chinese,Street Food,Budget
+22,Kuala Lumpur,Nasi Lemak Wanjo Kg Baru,Saloma Link Bridge; Petronas Twin Towers,Malaysian,Street Food,Budget
+23,Kuala Lumpur,Tapak Urban Street Dining,Petronas Twin Towers; Saloma Link Bridge,International,Street Food,Budget
+24,Kuala Lumpur,Restoran Archana,Central Market; Merdeka 118,Indian,Street Food,Budget
+25,Kuala Lumpur,Kim Lian Kee,Merdeka 118; Central Market,Chinese,Street Food,Budget
+26,Kuala Lumpur,Restoran Santa Nasi Lemak,Central Market; Merdeka 118,Malaysian,Street Food,Budget
+27,Kuala Lumpur,Pan Heong Restoran,Batu Caves,Chinese,Street Food,Budget
+28,Kuala Lumpur,Dhivya's Cafe,Batu Caves,Indian,Casual Dining,Budget
+29,Kuala Lumpur,MTR 1924,KL Bird Park; Thean Hou Temple,Indian,Casual Dining,Budget
+30,Kuala Lumpur,Peter's Pork Noodles,Thean Hou Temple; KL Bird Park,Chinese,Street Food,Budget
+31,Kuala Lumpur,Soodat Grill Batu Caves,Batu Caves,Malaysian,Street Food,Budget
+32,Kuala Lumpur,"Ali, Muthu & Ah Hock",Central Market; Merdeka 118,Malaysian,Casual Dining,Budget
+33,Kuala Lumpur,Meng Kee Grill Fish,Jalan Alor; Pavilion Bukit Bintang,Chinese,Street Food,Budget
+34,Kuala Lumpur,Yusoof dan Zakhir,Central Market; Merdeka 118,Indian,Street Food,Budget
+35,Selangor,Gordon Ramsay Bar & Grill,Sunway Lagoon,Western,Fine Dining,Luxury
+36,Selangor,The Resort Café (Sunway Resort),Sunway Lagoon,International,Buffet,Luxury
+37,Selangor,Mardhiyyah Hotel Grand Buffet,Blue Mosque (Shah Alam),International,Buffet,Luxury
+38,Selangor,Me'nate Steak Hub (Shah Alam),Blue Mosque (Shah Alam),Western,Casual Dining,Luxury
+39,Selangor,Atmosphere 360 (Mitsui Branch),Mitsui Outlet Park,International,Casual Dining,Middle Class
+40,Selangor,Busaba Thai,Sunway Lagoon,International,Casual Dining,Middle Class
+41,Selangor,Haidilao Hotpot (Sunway),Sunway Lagoon,Chinese,Casual Dining,Middle Class
+42,Selangor,Restoran Aroma Ikan Bakar,Sky Mirror; Kuala Selangor Fireflies,Malaysian,Casual Dining,Middle Class
+43,Selangor,River View Seafood Restaurant,Sky Mirror; Kuala Selangor Fireflies,Chinese,Casual Dining,Middle Class
+44,Selangor,N.16 Bus Cafe,Sekinchan Paddy Fields,Western,Cafe,Middle Class
+45,Selangor,Restoran Bagan,Sekinchan Paddy Fields,Chinese,Casual Dining,Middle Class
+46,Selangor,Villa Chee Restaurant,Sekinchan Paddy Fields,Malaysian,Casual Dining,Middle Class
+47,Selangor,Discovery Park Food Court,SplashMania; Skyline Luge,Malaysian,Street Food,Middle Class
+48,Selangor,The Hive (Gamuda Cove),SplashMania; Skyline Luge,Fusion,Cafe,Middle Class
+49,Selangor,Bumbu Desa (Mitsui),Mitsui Outlet Park,International,Casual Dining,Middle Class
+50,Selangor,Para Para (Mövenpick KLIA),Mitsui Outlet Park,International,Casual Dining,Middle Class
+51,Selangor,Lanai Casuarina,Kanching Rainforest Waterfall,Malaysian,Casual Dining,Middle Class
+52,Selangor,Rock Cafe Sunway,Sunway Lagoon,International,Street Food,Budget
+53,Selangor,Garlic Roasted Chicken Rice,Sunway Lagoon,Chinese,Street Food,Budget
+54,Selangor,Nasi Kandar Royale Kedah,Blue Mosque (Shah Alam),Malaysian,Street Food,Budget
+55,Selangor,Hayaki (Shah Alam),Blue Mosque (Shah Alam),Malaysian,Street Food,Budget
+56,Selangor,Sate Kajang Hj Samuri (Shah Alam),Blue Mosque (Shah Alam),Malaysian,Street Food,Budget
+57,Selangor,Auntie Kopitiam,Sky Mirror; Kuala Selangor Fireflies,Malaysian,Cafe,Budget
+58,Selangor,Warung Ibu Nasi Ambeng,Sky Mirror; Kuala Selangor Fireflies,Malaysian,Street Food,Budget
+59,Selangor,Abah & Sayang Sekinchan,Sekinchan Paddy Fields,Malaysian,Street Food,Budget
+60,Selangor,Sekinchan Loong Hua Seafood,Sekinchan Paddy Fields,Chinese,Street Food,Budget
+61,Selangor,Kuala Selangor Cendol,Sky Mirror; Fireflies,Malaysian,Street Food,Budget
+62,Selangor,Restoran 99 Selayang,Kanching Rainforest Waterfall; Batu Dam,Chinese,Street Food,Budget
+63,Selangor,Food Trucks @ Gamuda Cove,SplashMania; Skyline Luge,International,Street Food,Budget
+64,Selangor,Nasi Lemak Goreng Chef Fauzey,Blue Mosque (Shah Alam),Malaysian,Street Food,Budget
+65,Penang,Kebaya Dining Room,George Town Street Art; Clan Jetties; Cheong Fatt Tze (Blue Mansion),Peranakan,Fine Dining,Luxury
+66,Penang,Indigo at Blue Mansion,Cheong Fatt Tze (Blue Mansion); George Town Street Art,Fusion,Fine Dining,Luxury
+67,Penang,Gen 根,Clan Jetties; George Town Street Art,Fusion,Fine Dining,Luxury
+68,Penang,Ferringhi Grill,Batu Ferringhi Beach; Tropical Spice Garden,Western,Fine Dining,Luxury
+69,Penang,David Brown's Sky Terrace,Penang Hill (The Habitat),Western,Fine Dining,Luxury
+70,Penang,Auntie Gaik Lean's Old School Eatery,George Town Street Art; Clan Jetties,Peranakan,Casual Dining,Middle Class
+71,Penang,Tek Sen Restaurant,George Town Street Art; Clan Jetties,Chinese,Casual Dining,Middle Class
+72,Penang,Jawi House Cafe Gallery,George Town Street Art; Cheong Fatt Tze (Blue Mansion),Malaysian,Casual Dining,Middle Class
+73,Penang,Tree Monkey,Tropical Spice Garden; Penang National Park; Entopia,Fusion,Casual Dining,Middle Class
+74,Penang,Bora Bora by Sunset,Batu Ferringhi Beach,Western,Casual Dining,Middle Class
+75,Penang,The Ship (Batu Ferringhi),Batu Ferringhi Beach,Western,Casual Dining,Middle Class
+76,Penang,Andrew's Kampung,Batu Ferringhi Beach,Malaysian,Casual Dining,Middle Class
+77,Penang,Frandly Sea View,Escape Penang; Entopia; Penang National Park,Chinese,Casual Dining,Middle Class
+78,Penang,ChinaHouse,George Town Street Art; Clan Jetties,Western,Cafe,Middle Class
+79,Penang,Hameediyah Restaurant,George Town Street Art; Cheong Fatt Tze (Blue Mansion),Indian,Street Food,Budget
+80,Penang,Tai Tong Restaurant,George Town Street Art; Cheong Fatt Tze (Blue Mansion),Chinese,Street Food,Budget
+81,Penang,Air Itam Laksa,Kek Lok Si Temple; Penang Hill (The Habitat),Malaysian,Street Food,Budget
+82,Penang,Sister Curry Mee,Kek Lok Si Temple; Penang Hill (The Habitat),Malaysian,Street Food,Budget
+83,Penang,Long Beach King Food Court,Batu Ferringhi Beach,International,Street Food,Budget
+84,Penang,Gurney Drive Food Court,George Town Heritage; Gurney Drive,Malaysian,Street Food,Budget
+85,Penang,Woodfire Pizza (Batu Ferringhi),Batu Ferringhi Beach,Western,Street Food,Budget
+86,Penang,Moh Teng Pheow Nyonya Koay,George Town Street Art; Cheong Fatt Tze (Blue Mansion),Peranakan,Street Food,Budget
+87,Penang,Restoran Khaleel,Escape Penang; Entopia; Teluk Bahang,Indian,Street Food,Budget
+88,Penang,Penang Hill Food Court (Cliff Cafe),Penang Hill (The Habitat),Malaysian,Street Food,Budget
+89,Penang,CF Food Court,Clan Jetties; George Town Street Art,Malaysian,Street Food,Budget
+90,Perak,Jeff's Cellar,Lost World of Tambun; Kek Look Tong Cave Temple,International,Fine Dining,Luxury
+91,Perak,The Pomelo,Lost World of Tambun; Kek Look Tong Cave Temple,Fusion,Fine Dining,Luxury
+92,Perak,Pagoda (Weil Hotel),Ipoh Old Town,Chinese,Fine Dining,Luxury
+93,Perak,Fisherman’s Cove,Pangkor Island,International,Fine Dining,Luxury
+94,Perak,Plan B (Ipoh),Ipoh Old Town,Western,Cafe,Middle Class
+95,Perak,Nam Heong White Coffee,Ipoh Old Town,Chinese,Casual Dining,Middle Class
+96,Perak,Secret Garden Ipoh,Ipoh Old Town,Western,Casual Dining,Middle Class
+97,Perak,Daddy’s Cafe,Pangkor Island,Western,Casual Dining,Middle Class
+98,Perak,Uncle Lim’s Kitchen,Pangkor Island,Peranakan,Casual Dining,Middle Class
+99,Perak,STG Taiping (Tea House),Taiping Lake Gardens,Western,Cafe,Middle Class
+100,Perak,Flemington Garden Terrace,Taiping Lake Gardens,International,Casual Dining,Middle Class
+101,Perak,Sidai Restaurant,Royal Belum Rainforest,Malaysian,Casual Dining,Middle Class
+102,Perak,Restoran Lou Wong,Ipoh Old Town,Chinese,Street Food,Budget
+103,Perak,Restoran Onn Kee,Ipoh Old Town,Chinese,Street Food,Budget
+104,Perak,Funny Mountain Soya Bean,Ipoh Old Town,Chinese,Street Food,Budget
+105,Perak,Kong Heng Kopitiam,Ipoh Old Town,Chinese,Street Food,Budget
+106,Perak,Gunung Rapat Heong Peah,Kek Look Tong Cave Temple,Chinese,Street Food,Budget
+107,Perak,Larut Matang Food Court,Taiping Lake Gardens,Malaysian,Street Food,Budget
+108,Perak,Ansari Cendol,Taiping Lake Gardens,Malaysian,Street Food,Budget
+109,Perak,Nasi Dagang Shima,Pangkor Island,Malaysian,Street Food,Budget
+110,Perak,Kellie's Castle Cafe,Kellie’s Castle,Malaysian,Street Food,Budget
+111,Perak,Gua Tempurung Cafe,Gua Tempurung,Malaysian,Street Food,Budget
+112,Perak,Warung Belum,Royal Belum Rainforest,Malaysian,Street Food,Budget
+113,Johor,Tosca (DoubleTree by Hilton),Tan Hiok Nee Street; Sultan Abu Bakar Mosque,Western,Fine Dining,Luxury
+114,Johor,Amaya Food Gallery,Tan Hiok Nee Street; Sultan Abu Bakar Mosque,International,Fine Dining,Luxury
+115,Johor,Di Mare (Anantara),Desaru Coast Adventure Waterpark,International,Fine Dining,Luxury
+116,Johor,Prego (The Westin),Desaru Coast Adventure Waterpark,Western,Fine Dining,Luxury
+117,Johor,Bricks Family Restaurant,Legoland Malaysia,International,Buffet,Luxury
+118,Johor,Flowers in the Window,Tan Hiok Nee Street; Sultan Abu Bakar Mosque,Western,Cafe,Middle Class
+119,Johor,Hard Rock Cafe Desaru Coast,Desaru Coast Adventure Waterpark,Western,Casual Dining,Middle Class
+120,Johor,Absolute Thai (JPO),Johor Premium Outlets (JPO),International,Casual Dining,Middle Class
+121,Johor,Dragon-i (JPO),Johor Premium Outlets (JPO),Chinese,Casual Dining,Middle Class
+122,Johor,The Chicken Rice Shop (Medini),Legoland Malaysia,Malaysian,Casual Dining,Middle Class
+123,Johor,Secret Recipe (Medini Mall),Legoland Malaysia,Western,Casual Dining,Middle Class
+124,Johor,Padi @ Putuo Village,Putuo Village,Fusion,Cafe,Middle Class
+125,Johor,Restoran Kin Hua,Tan Hiok Nee Street; Sultan Abu Bakar Mosque,Chinese,Street Food,Budget
+126,Johor,Salahuddin Bakery,Tan Hiok Nee Street; Sultan Abu Bakar Mosque,Indian,Street Food,Budget
+127,Johor,Hiap Joo Bakery,Tan Hiok Nee Street; Sultan Abu Bakar Mosque,Chinese,Street Food,Budget
+128,Johor,Itroo Cafe,Tan Hiok Nee Street; Sultan Abu Bakar Mosque,Malaysian,Street Food,Budget
+129,Johor,Medini Mall Food Court,Legoland Malaysia,International,Street Food,Budget
+130,Johor,OldTown White Coffee (Medini),Legoland Malaysia,Malaysian,Street Food,Budget
+131,Johor,JPO Food Court,Johor Premium Outlets (JPO),International,Street Food,Budget
+132,Johor,Rawa Island Resort Restaurant,Rawa Island,International,Casual Dining,Middle Class
+133,Johor,Mersing Seafood Restaurant,Rawa Island (Land-side Jetty Hub),Chinese,Casual Dining,Middle Class
+134,Johor,Endau-Rompin Basecamp Cafe,Endau-Rompin National Park,Malaysian,Street Food,Budget
+135,Melaka,The Mansion (The Majestic),Jonker Walk; A Famosa; River Cruise; The Stadthuys,Peranakan,Fine Dining,Luxury
+136,Melaka,The River Grill (Casa del Rio),Jonker Walk; River Cruise; The Stadthuys,International,Fine Dining,Luxury
+137,Melaka,Pampas Sky Dining,Melaka River Cruise; The Stadthuys,Western,Fine Dining,Luxury
+138,Melaka,Ames Hotel Grand Buffet,Melaka Zoo,International,Buffet,Luxury
+139,Melaka,Nancy's Kitchen,Jonker Walk; The Stadthuys; A Famosa,Peranakan,Casual Dining,Middle Class
+140,Melaka,Wild Coriander,Melaka River Cruise; Jonker Walk; A Famosa,Malaysian,Casual Dining,Middle Class
+141,Melaka,The Daily Fix Cafe,Jonker Walk; The Stadthuys,Western,Cafe,Middle Class
+142,Melaka,The Baboon House,Jonker Walk; A Famosa,Fusion,Cafe,Middle Class
+143,Melaka,Todd's Melaka,Encore Melaka; Melaka Straits Mosque,Fusion,Casual Dining,Middle Class
+144,Melaka,Amy Heritage Nyonya,A Famosa; The Stadthuys,Peranakan,Casual Dining,Middle Class
+145,Melaka,Mudzaffar Hotel Dining,Melaka Zoo,Malaysian,Buffet,Middle Class
+146,Melaka,Jonker 88,Jonker Walk; The Stadthuys,Peranakan,Street Food,Budget
+147,Melaka,Hoe Kee Chicken Rice Ball,Jonker Walk; A Famosa; The Stadthuys,Chinese,Street Food,Budget
+148,Melaka,Capitol Satay Celup,A Famosa; The Stadthuys; River Cruise,Malaysian,Street Food,Budget
+149,Melaka,Klebang Original Coconut Shake,Klebang Sand Dunes,Malaysian,Street Food,Budget
+150,Melaka,Barkat Take Away,Klebang Sand Dunes,Malaysian,Street Food,Budget
+151,Melaka,Nasi Lemak Ujong Pasir,Melaka Straits Mosque; A Famosa,Malaysian,Street Food,Budget
+152,Melaka,Ayer Keroh Medan Selera,Melaka Zoo,Malaysian,Street Food,Budget
+153,Melaka,Ee Ji Ban Chicken Rice,Melaka Straits Mosque; A Famosa,Chinese,Casual Dining,
+154,Pahang,The Dining Room,Cameron Highlands Tea Plantations,Western,Fine Dining,Luxury
+155,Pahang,The Olive,Genting SkyWorlds,International,Fine Dining,Luxury
+156,Pahang,Burger & Lobster,Genting SkyWorlds,Western,Casual Dining,Luxury
+157,Pahang,Hyatt Regency Sembilang,Teluk Cempedak,Malaysian,Fine Dining,Luxury
+158,Pahang,Tamarind @ Japamala,Tioman Island,Fusion,Fine Dining,Luxury
+159,Pahang,Cameron Organic Steamboat,Cameron Highlands Tea Plantations,Chinese,Casual Dining,Middle Class
+160,Pahang,Genting Garden Hotpot,Genting SkyWorlds,Chinese,Casual Dining,Middle Class
+161,Pahang,Din Tai Fung (Genting),Genting SkyWorlds,Chinese,Casual Dining,Middle Class
+162,Pahang,The Glasshouse,Fraser’s Hill,Western,Cafe,Middle Class
+163,Pahang,Mutiara Taman Negara Restaurant,Taman Negara National Park,Malaysian,Casual Dining,Middle Class
+164,Pahang,La Cigogne,Colmar Tropicale,International,Casual Dining,Middle Class
+165,Pahang,Le Poulet Roti,Colmar Tropicale,Western,Casual Dining,Middle Class
+166,Pahang,Paya Beach Resort Restaurant,Tioman Island,International,Buffet,Middle Class
+167,Pahang,Singh Chapati Urban Grill,Cameron Highlands Tea Plantations,Indian,Casual Dining,Middle Class
+168,Pahang,Malaysian Food Street,Genting SkyWorlds,Malaysian,Street Food,Budget
+169,Pahang,Medan Selera Brinchang,Cameron Highlands Tea Plantations,Malaysian,Street Food,Budget
+170,Pahang,Boh Tea Centre Cafe,Cameron Highlands Tea Plantations,Western,Cafe,Budget
+171,Pahang,Tioman Cabana,Tioman Island,Fusion,Cafe,Budget
+172,Pahang,Mama Chop Floating Restaurant,Taman Negara National Park,Malaysian,Street Food,Budget
+173,Pahang,Scott's Pub & Restaurant,Fraser’s Hill,Western,Casual Dining,Budget
+174,Pahang,Sungai Lembing Mee Jawa,Rainbow Waterfall (Sungai Lembing),Chinese,Street Food,Budget
+175,Pahang,Nasi Lemak Zaman,Teluk Cempedak,Malaysian,Street Food,Budget
+176,Pahang,Hoi Yin Curry Mee,Teluk Cempedak,Chinese,Street Food,Budget
+177,Pahang,Sg Lembing Coconut Biscuits,Rainbow Waterfall (Sungai Lembing),Chinese,Street Food,Budget
+178,Kedah,The Gulai House (The Datai),Langkawi SkyBridge; Kilim Karst Geoforest Park,Malaysian,Fine Dining,Luxury
+179,Kedah,Ikan-Ikan (Four Seasons),Kilim Karst Geoforest Park,Malaysian,Fine Dining,Luxury
+180,Kedah,Stars Above (Alor Setar Tower),Alor Setar Tower; Zahir Mosque,International,Fine Dining,Luxury
+181,Kedah,Kayu Puti (St. Regis),Kilim Karst Geoforest Park,Fusion,Fine Dining,Luxury
+182,Kedah,Hole in the Wall,Kilim Karst Geoforest Park,Malaysian,Casual Dining,Middle Class
+183,Kedah,Scarborough Fish & Chips,Langkawi SkyBridge,Western,Casual Dining,Middle Class
+184,Kedah,The Peak Restaurant,Gunung Jerai,International,Casual Dining,Middle Class
+185,Kedah,Royale Signature Restaurant,Zahir Mosque; Alor Setar Tower,International,Buffet,Middle Class
+186,Kedah,Kapal Layar Restaurant,Langkawi SkyBridge,Chinese,Casual Dining,Middle Class
+187,Kedah,Paddy Museum Cafe,Paddy Museum,Malaysian,Cafe,Middle Class
+188,Kedah,Nasi Kandar Yasmeen,Zahir Mosque; Alor Setar Tower,Malaysian,Street Food,Budget
+189,Kedah,Laksa Beras Merbok,Bujang Valley Archaeological Museum,Malaysian,Street Food,Budget
+190,Kedah,Nasi Lemak Haji Ali,Zahir Mosque; Alor Setar Tower,Malaysian,Street Food,Budget
+191,Kedah,Langkawi SkyBridge Stalls,Langkawi SkyBridge,Malaysian,Street Food,Budget
+192,Kedah,Kilim Jetty Food Stalls,Kilim Karst Geoforest Park,Malaysian,Street Food,Budget
+193,Kedah,Warung Sungai Sedim,Tree Top Walk Sungai Sedim,Malaysian,Street Food,Budget
+194,Kedah,Restoran Tok Keramat,Kilim Karst Geoforest Park,Malaysian,Street Food,Budget
+195,Kedah,Alor Setar Breakfast Station,Zahir Mosque; Alor Setar Tower,Malaysian,Street Food,Budget
+196,Terengganu,The Akyra (The Taaras),Redang Island,Fusion,Fine Dining,Luxury
+197,Terengganu,Duyong Marina Restaurant,Kuala Terengganu Drawbridge; Crystal Mosque; Islamic Civilization Park,Malaysian,Fine Dining,Luxury
+198,Terengganu,Santutee (The Taaras),Redang Island,International,Casual Dining,Luxury
+199,Terengganu,BuBu Terrace,Perhentian Islands,Western,Casual Dining,Luxury
+200,Terengganu,Manis Cafe,Kuala Terengganu Drawbridge; Pasar Payang,Malaysian,Casual Dining,Middle Class
+201,Terengganu,On The Way Kopitiam,Pasar Payang; Kuala Terengganu Drawbridge,Malaysian,Cafe,Middle Class
+202,Terengganu,TTI River Cruise Cafe,Islamic Civilization Park; Crystal Mosque,Malaysian,Casual Dining,Middle Class
+203,Terengganu,Restoran Mat Binjai,Pasar Payang; Kuala Terengganu Drawbridge,Malaysian,Casual Dining,Middle Class
+204,Terengganu,Laguna Redang Restaurant,Redang Island,Malaysian,Buffet,Middle Class
+205,Terengganu,Perhentian Island Resort Dining,Perhentian Islands,International,Casual Dining,Middle Class
+206,Terengganu,Kenyir Eco Resort Dining,Kenyir Lake,Malaysian,Casual Dining,Middle Class
+207,Terengganu,Batu Buruk Beach Stalls,Batu Buruk Beach,Malaysian,Street Food,Budget
+208,Terengganu,Pasar Payang Food Court,Pasar Payang,Malaysian,Street Food,Budget
+209,Terengganu,Fauzi Nasi Kerabu,Kuala Terengganu Drawbridge; Pasar Payang,Malaysian,Street Food,Budget
+210,Terengganu,Mama's Cafe,Perhentian Islands,Malaysian,Street Food,Budget
+211,Terengganu,Redang De' Rimba Cafe,Redang Island,Malaysian,Street Food,Budget
+212,Terengganu,Gawi Jetty Stalls,Kenyir Lake,Malaysian,Street Food,Budget
+213,Terengganu,Nasi Dagang Atas Tol (Branch),Batu Buruk Beach,Malaysian,Street Food,Budget
+214,Kelantan,Cerana Villa Resort Restaurant,Pantai Cahaya Bulan,Malaysian,Fine Dining,Luxury
+215,Kelantan,Jade Restaurant (Grand Renai),Siti Khadijah Market; Istana Jahar,Chinese,Fine Dining,Luxury
+216,Kelantan,Cafe Orient (Perdana Hotel),Siti Khadijah Market; Istana Jahar,International,Buffet,Luxury
+217,Kelantan,Kopitiam Kita,Siti Khadijah Market; Istana Jahar,Malaysian,Cafe,Middle Class
+218,Kelantan,Four Seasons Restaurant,Siti Khadijah Market; Istana Jahar,Chinese,Casual Dining,Middle Class
+219,Kelantan,Restoran Nasi Kerabu Azma,Pantai Cahaya Bulan,Malaysian,Casual Dining,Middle Class
+220,Kelantan,Me'nate Steak Hub (Kota Bharu),Siti Khadijah Market; Istana Jahar,Western,Casual Dining,Middle Class
+221,Kelantan,Stong Hill Basecamp Cafe,Gunung Stong State Park,Malaysian,Casual Dining,Middle Class
+222,Kelantan,Siti Khadijah Market Food Court,Siti Khadijah Market,Malaysian,Street Food,Budget
+223,Kelantan,Nasi Salad (Near Istana Jahar),Istana Jahar; Siti Khadijah Market,Malaysian,Street Food,Budget
+224,Kelantan,Pantai Cahaya Bulan Seafood Stalls,Pantai Cahaya Bulan,Malaysian,Street Food,Budget
+225,Kelantan,Restoran Laksam Power,Siti Khadijah Market; Istana Jahar,Malaysian,Street Food,Budget
+226,Kelantan,Dabong Station Nasi Kerabu,Jungle Railway (Dabong),Malaysian,Street Food,Budget
+227,Kelantan,Gua Musang Old Town Kopitiam,Gua Musang Caves,Chinese,Cafe,Budget
+228,Kelantan,Warung Kampung Laut,Kampung Laut Mosque,Malaysian,Street Food,Budget
+229,Kelantan,Tumpat Local Thai Food Stalls,Wat Phothivihan (Reclining Buddha),Fusion,Street Food,Budget
+230,Negeri Sembilan,Wave Dining (Avillion),Port Dickson Beaches; Army Museum Port Dickson,Western,Fine Dining,Luxury
+231,Negeri Sembilan,Roselle Coffee House,Port Dickson Beaches; Blue Lagoon,International,Buffet,Luxury
+232,Negeri Sembilan,Umi Japanese Restaurant,Port Dickson Beaches; Blue Lagoon,Japanese,Fine Dining,Luxury
+233,Negeri Sembilan,Gim Men Seafood,Port Dickson Beaches; Army Museum Port Dickson,Chinese,Casual Dining,Middle Class
+234,Negeri Sembilan,Restoran King's Char Kuey Teow,Masjid Sri Sendayan,Malaysian,Casual Dining,Middle Class
+235,Negeri Sembilan,Hayat Cafe,Masjid Sri Sendayan,Western,Cafe,Middle Class
+236,Negeri Sembilan,El-Cactus,Port Dickson Beaches,Fusion,Casual Dining,Middle Class
+237,Negeri Sembilan,Weng Yin Seafood Village,Port Dickson Beaches; Blue Lagoon,Chinese,Casual Dining,Middle Class
+238,Negeri Sembilan,Restoran Seri Menanti,Seri Menanti Royal Museum,Malaysian,Casual Dining,Middle Class
+239,Negeri Sembilan,Warung Salai Port Dickson,Port Dickson Beaches; Army Museum Port Dickson,Malaysian,Street Food,Budget
+240,Negeri Sembilan,Teluk Kemang Food Court,Port Dickson Beaches,Malaysian,Street Food,Budget
+241,Negeri Sembilan,Ulu Bendul Food Stalls,Ulu Bendul Recreational Park; Gunung Angsi,Malaysian,Street Food,Budget
+242,Negeri Sembilan,Mee Tarik Warisan Asli,Masjid Sri Sendayan,Chinese,Casual Dining,Budget
+243,Negeri Sembilan,Jelita Ostrich Farm Cafe,Jelita Ostrich Farm,Fusion,Cafe,Budget
+244,Negeri Sembilan,Ais Kepal Milo PD,Port Dickson Beaches; Army Museum Port Dickson,Malaysian,Street Food,Budget
+245,Negeri Sembilan,Pancuran Berlubang Warung,Port Dickson Beaches; Blue Lagoon,Malaysian,Street Food,Budget
+246,Sarawak,Marriott Café (Mulu),Gunung Mulu National Park,International,Buffet,Luxury
+247,Sarawak,The Junk,Kuching Waterfront; Darul Hana Bridge; Borneo Cultures Museum,Fusion,Casual Dining,Luxury
+248,Sarawak,Roots Bistronomy,Borneo Cultures Museum; Kuching Waterfront,Fusion,Fine Dining,Luxury
+249,Sarawak,Nu Er Hong (Pullman),Kuching Waterfront; Darul Hana Bridge,Chinese,Fine Dining,Luxury
+250,Sarawak,Restaurant Budaya,Sarawak Cultural Village,Malaysian,Casual Dining,Middle Class
+251,Sarawak,Lepau Restaurant,Borneo Cultures Museum; Kuching Waterfront,Malaysian,Casual Dining,Middle Class
+252,Sarawak,James Brooke Bistro,Kuching Waterfront; Darul Hana Bridge,Western,Casual Dining,Middle Class
+253,Sarawak,Zinc Restaurant & Bar,Kuching Waterfront; Darul Hana Bridge,Western,Casual Dining,Middle Class
+254,Sarawak,Bla Bla Bla,Borneo Cultures Museum; Kuching Waterfront,Fusion,Casual Dining,Middle Class
+255,Sarawak,Borneo Cultures Museum Restaurant,Borneo Cultures Museum,Malaysian,Cafe,Middle Class
+256,Sarawak,Cafe Mulu (Park HQ),Gunung Mulu National Park,Malaysian,Casual Dining,Middle Class
+257,Sarawak,Top Spot Food Court,Kuching Waterfront; Darul Hana Bridge,Chinese,Street Food,Budget
+258,Sarawak,Carpenter Street Hawkers,Kuching Waterfront; Borneo Cultures Museum,Chinese,Street Food,Budget
+259,Sarawak,Bako Park Cafeteria,Bako National Park,Malaysian,Buffet,Budget
+260,Sarawak,Good Luck Cafe,Gunung Mulu National Park,Malaysian,Street Food,Budget
+261,Sarawak,Niah Caves Canteen,Niah Caves,Malaysian,Street Food,Budget
+262,Sarawak,Kafe Cangkir,Kuching Waterfront; Darul Hana Bridge,Malaysian,Cafe,Budget
+263,Sarawak,Kota Padawan Food Stalls,Semenggoh Wildlife Centre,Malaysian,Street Food,Budget
+264,Sarawak,Chong Choon Cafe,Kuching Waterfront; Borneo Cultures Museum,Malaysian,Cafe,Budget
+265,Sabah,Balsam Buffet Restaurant,Mount Kinabalu; Kundasang Desa Dairy Farm,International,Buffet,Luxury
+266,Sabah,Horizon @ Hyatt Centric,Tanjung Aru Beach; Mari Mari Cultural Village,International,Fine Dining,Luxury
+267,Sabah,The Glasshouse (Sandakan),Sepilok Orangutan Rehabilitation Centre,Fusion,Fine Dining,Luxury
+268,Sabah,Sipadan Water Village Dining,Sipadan Island; Bohey Dulang Island,International,Buffet,Luxury
+269,Sabah,Welcome Seafood Restaurant,Tanjung Aru Beach; Mari Mari Cultural Village,Chinese,Casual Dining,Middle Class
+270,Sabah,Little Tokyo Kundasang,Kundasang Desa Dairy Farm; Mount Kinabalu,Japanese,Casual Dining,Middle Class
+271,Sabah,Mango Garden Restaurant,Sepilok Orangutan Rehabilitation Centre,Malaysian,Casual Dining,Middle Class
+272,Sabah,Kinabatangan Riverside Dining,Kinabatangan River Safari,Malaysian,Buffet,Middle Class
+273,Sabah,Pine Resort Restaurant,Kundasang Desa Dairy Farm; Mount Kinabalu,Western,Casual Dining,Middle Class
+274,Sabah,Lucy's Kitchen,Tanjung Aru Beach; Mari Mari Cultural Village,Fusion,Casual Dining,Middle Class
+275,Sabah,Sepilok Jungle Resort Cafe,Sepilok Orangutan Rehabilitation Centre,Malaysian,Casual Dining,Middle Class
+276,Sabah,Tanjung Aru Food Court,Tanjung Aru Beach,Malaysian,Street Food,Budget
+277,Sabah,Desa Dairy Farm Cafe,Kundasang Desa Dairy Farm,Western,Cafe,Budget
+278,Sabah,Gaya Street Hawkers,Mari Mari Cultural Village; Tanjung Aru Beach,Malaysian,Street Food,Budget
+279,Sabah,Semporna Night Market,Sipadan Island; Bohey Dulang Island,Malaysian,Street Food,Budget
+280,Sabah,Bakut Restoran,Mari Mari Cultural Village,Malaysian,Street Food,Budget
+281,Sabah,Nasi Lemak Antarabangsa (KK),Tanjung Aru Beach,Malaysian,Street Food,Budget
+282,Sabah,Restoran Labuk,Sepilok Orangutan Rehabilitation Centre,Malaysian,Street Food,Budget
+283,Perlis,Putra Brasmana Dining,Al-Hussain Mosque; Kota Kayang Museum,International,Casual Dining,Luxury
+284,Perlis,Timah Tasoh Lake Resort Restaurant,Timah Tasoh Dam,Malaysian,Casual Dining,Luxury
+285,Perlis,Restoran Terapung Kuala Perlis,Al-Hussain Mosque; Kota Kayang Museum,Malaysian,Casual Dining,Middle Class
+286,Perlis,Ants Cafe (Ants Hotel),Perlis Snake & Reptile Farm; Tasik Melati,Western,Cafe,Middle Class
+287,Perlis,Ocean View Seafood,Al-Hussain Mosque; Kota Kayang Museum,Chinese,Casual Dining,Middle Class
+288,Perlis,Timah Tasoh Cafe,Timah Tasoh Dam,Malaysian,Cafe,Middle Class
+289,Perlis,Medan Ikan Bakar Kuala Perlis,Al-Hussain Mosque; Kota Kayang Museum,Malaysian,Street Food,Budget
+290,Perlis,Kak Su Laksa,Al-Hussain Mosque; Kota Kayang Museum,Malaysian,Street Food,Budget
+291,Perlis,Gua Kelam Cafe,Gua Kelam,Malaysian,Street Food,Budget
+292,Perlis,Wang Kelian Border Market Stalls,Wang Kelian Viewpoint,Malaysian,Street Food,Budget
+293,Perlis,Anjung Wang Kelian,Wang Kelian Viewpoint; Gua Kelam,Malaysian,Street Food,Budget
+294,Perlis,Tasik Melati Food Stalls,Tasik Melati Recreational Park,Malaysian,Street Food,Budget
+295,Perlis,Restoran Capati Medan Market,Perlis Snake & Reptile Farm; Perlis Herbal Garden,Indian,Street Food,Budget
+296,Perlis,Hana Cafe Kuala Perlis,Al-Hussain Mosque,Western,Cafe,Budget
+297,Perlis,Warung Bang Teh,Timah Tasoh Dam,Malaysian,Street Food,Budget
+298,Putrajaya,Latest Recipe (Le Méridien),Putra Mosque; Putrajaya Lake Cruise; Putrajaya Botanical Garden,International,Buffet,Luxury
+299,Putrajaya,Le Mei (Le Méridien),Putra Mosque; Putrajaya Lake Cruise; Putrajaya Botanical Garden,Chinese,Fine Dining,Luxury
+300,Putrajaya,Manja @ Putrajaya,Seri Wawasan Bridge; Putrajaya Lake Cruise; Millennium Monument,Malaysian,Fine Dining,Luxury
+301,Putrajaya,Skyides,Seri Wawasan Bridge; Millennium Monument,Fusion,Fine Dining,Luxury
+302,Putrajaya,Umai Cafe,Millennium Monument; Seri Wawasan Bridge; Putrajaya Lake Cruise,Malaysian,Casual Dining,Middle Class
+303,Putrajaya,Ekues Cabin Cafe,Putrajaya Botanical Garden; Moroccan Pavilion,Western,Cafe,Middle Class
+304,Putrajaya,Ayer@8 Food Hub,Seri Wawasan Bridge; Putrajaya Lake Cruise; Millennium Monument,International,Casual Dining,Middle Class
+305,Putrajaya,PappaRich (Putra Square),Putra Mosque; Putrajaya Lake Cruise,Malaysian,Casual Dining,Middle Class
+306,Putrajaya,Summer Pot,Wetlands Park,Malaysian,Casual Dining,Middle Class
+307,Putrajaya,Botanical Garden Cafe,Putrajaya Botanical Garden; Moroccan Pavilion,Western,Cafe,Middle Class
+308,Putrajaya,Selera Putra (Food Court),Putra Mosque; Putrajaya Lake Cruise,Malaysian,Street Food,Budget
+309,Putrajaya,Darussalam (Precinct 8),Putrajaya Lake Cruise; Seri Wawasan Bridge,Indian,Street Food,Budget
+310,Putrajaya,Precinct 2 Food Trucks,Millennium Monument; Seri Wawasan Bridge,International,Street Food,Budget
+311,Putrajaya,Medan Selera Presint 8,Putrajaya Lake Cruise; Seri Wawasan Bridge,Malaysian,Street Food,Budget
+312,Putrajaya,Wetlands Park Canteen,Wetlands Park,Malaysian,Street Food,Budget
+313,Labuan,Victoria's Brasserie (Dorsett),Labuan War Cemetery; Financial Park Labuan,International,Buffet,Luxury
+314,Labuan,The Raffles (Tiara Labuan),Labuan Marine Museum; Financial Park Labuan,International,Fine Dining,Luxury
+315,Labuan,Fishermen's Wharf Labuan,Labuan Marine Museum; Financial Park Labuan,Chinese,Casual Dining,Middle Class
+316,Labuan,Mawilla Seafood Restaurant,Labuan Marine Museum; Labuan Marine Park,Malaysian,Casual Dining,Middle Class
+317,Labuan,Mortar Cafe,Financial Park Labuan; Labuan War Cemetery,Western,Cafe,Middle Class
+318,Labuan,New Sung Hwa Seafood,Peace Park; Chimney Museum,Chinese,Casual Dining,Middle Class
+319,Labuan,Blue Wave Cafe,Labuan Bird Park; Chimney Museum,Malaysian,Cafe,Middle Class
+320,Labuan,Financial Park Food Court,Financial Park Labuan; Labuan War Cemetery,International,Street Food,Budget
+321,Labuan,Peace Park Snack Stalls,Peace Park,Malaysian,Street Food,Budget
+322,Labuan,Chimney Museum Canteen,Chimney Museum; Labuan Bird Park,Malaysian,Street Food,Budget
+323,Labuan,Anjung Ketam,Labuan Marine Park,Malaysian,Street Food,Budget
+324,Labuan,Kedai Kopi Kwang Chow,Financial Park Labuan; Labuan War Cemetery,Chinese,Cafe,Budget
+325,Labuan,Labuan Bird Park Snack Bar,Labuan Bird Park,Malaysian,Street Food,Budget
+326,Labuan,Warung Sate Labuan,Labuan War Cemetery; Financial Park Labuan,Malaysian,Street Food,Budget

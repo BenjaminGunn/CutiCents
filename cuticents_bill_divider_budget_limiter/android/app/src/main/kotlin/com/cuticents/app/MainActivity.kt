@@ -1,4 +1,4 @@
-package com.example.cuticents_bill_divider_budget_limiter
+package com.cuticents.app
 
 import io.flutter.embedding.android.FlutterActivity
 

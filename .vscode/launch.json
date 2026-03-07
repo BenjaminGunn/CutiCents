@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "cuticents_bill_divider_budget_limiter",
+            "cwd": "cuticents_bill_divider_budget_limiter",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "cuticents_bill_divider_budget_limiter (profile mode)",
+            "cwd": "cuticents_bill_divider_budget_limiter",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "cuticents_bill_divider_budget_limiter (release mode)",
+            "cwd": "cuticents_bill_divider_budget_limiter",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}

@@ -33,6 +33,15 @@ class TripViewModel extends ChangeNotifier {
     );
   }
 
+  /// Public method to generate invite code
+  String generateInviteCode() => _generateInviteCode();
+
+  /// Add a trip directly to the list
+  void addTrip(Trip trip) {
+    _trips.add(trip);
+    notifyListeners();
+  }
+
   /// Create a new trip
   Future<String?> createTrip({
     required String name,
@@ -84,12 +93,62 @@ class TripViewModel extends ChangeNotifier {
 
     try {
       _trips = await _firebaseService.getUserTrips(userId);
+      // Auto-update trip statuses based on dates
+      await updateTripStatusesBasedOnDates();
       _isLoading = false;
       notifyListeners();
     } catch (e) {
       _isLoading = false;
       _errorMessage = 'Failed to load trips: $e';
       notifyListeners();
+    }
+  }
+
+  /// Update trip statuses based on current date
+  /// - Upcoming trips become Ongoing when start date arrives
+  /// - Ongoing trips become Completed when end date passes
+  Future<void> updateTripStatusesBasedOnDates() async {
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+
+    for (int i = 0; i < _trips.length; i++) {
+      final trip = _trips[i];
+      TripStatus? newStatus;
+
+      if (trip.startDate != null && trip.endDate != null) {
+        final startDate = DateTime(trip.startDate!.year, trip.startDate!.month, trip.startDate!.day);
+        final endDate = DateTime(trip.endDate!.year, trip.endDate!.month, trip.endDate!.day);
+
+        if (trip.status == TripStatus.upcoming) {
+          // Move to ongoing if start date has arrived
+          if (today.isAtSameMomentAs(startDate) || today.isAfter(startDate)) {
+            if (today.isAfter(endDate)) {
+              newStatus = TripStatus.completed;
+            } else {
+              newStatus = TripStatus.ongoing;
+            }
+          }
+        } else if (trip.status == TripStatus.ongoing) {
+          // Move to completed if end date has passed
+          if (today.isAfter(endDate)) {
+            newStatus = TripStatus.completed;
+          }
+        }
+      }
+
+      if (newStatus != null) {
+        final updatedTrip = trip.copyWith(status: newStatus);
+        try {
+          await _firebaseService.updateTrip(updatedTrip);
+          _trips[i] = updatedTrip;
+          if (_currentTrip?.id == trip.id) {
+            _currentTrip = updatedTrip;
+          }
+        } catch (e) {
+          // Log error but continue with other trips
+          debugPrint('Failed to update trip status for ${trip.id}: $e');
+        }
+      }
     }
   }
 
@@ -305,6 +364,31 @@ class TripViewModel extends ChangeNotifier {
     } catch (e) {
       _errorMessage = 'Failed to complete trip: $e';
       notifyListeners();
+    }
+  }
+
+  /// Delete a trip
+  Future<String?> deleteTrip(String tripId) async {
+    _isLoading = true;
+    _errorMessage = null;
+    notifyListeners();
+
+    try {
+      await _firebaseService.deleteTrip(tripId);
+
+      _trips.removeWhere((t) => t.id == tripId);
+      if (_currentTrip?.id == tripId) {
+        _currentTrip = null;
+      }
+
+      _isLoading = false;
+      notifyListeners();
+      return null; // Success
+    } catch (e) {
+      _isLoading = false;
+      _errorMessage = 'Failed to delete trip: $e';
+      notifyListeners();
+      return _errorMessage;
     }
   }
 

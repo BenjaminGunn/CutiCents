@@ -1,15 +1,17 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
 import '../models/trip.dart';
 import '../models/expense.dart';
 import '../models/user.dart';
 
-/// Mock Firebase Service - Replace with real Firebase when configured
-/// This allows the app to run without Firebase setup
+/// Firebase Service using Cloud Firestore
 class FirebaseService {
-  // In-memory storage for mock data
-  final Map<String, Trip> _trips = {};
-  final Map<String, User> _users = {};
-  final Map<String, List<Expense>> _expenses = {};
-  final Map<String, Map<String, bool>> _paidSettlements = {};
+  final FirebaseFirestore _firestore = FirebaseFirestore.instance;
+
+  // Collection references
+  CollectionReference<Map<String, dynamic>> get _tripsCollection =>
+      _firestore.collection('trips');
+  CollectionReference<Map<String, dynamic>> get _usersCollection =>
+      _firestore.collection('users');
 
   FirebaseService();
 
@@ -18,40 +20,50 @@ class FirebaseService {
   // ============================================================
 
   Future<void> createTrip(Trip trip) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    _trips[trip.id] = trip;
+    await _tripsCollection.doc(trip.id).set(trip.toMap());
   }
 
   Future<Trip?> getTrip(String tripId) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    return _trips[tripId];
+    final doc = await _tripsCollection.doc(tripId).get();
+    if (doc.exists && doc.data() != null) {
+      return Trip.fromMap(doc.data()!);
+    }
+    return null;
   }
 
   Future<Trip?> getTripByInviteCode(String inviteCode) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    try {
-      return _trips.values.firstWhere((t) => t.inviteCode == inviteCode);
-    } catch (_) {
-      return null;
+    final query = await _tripsCollection
+        .where('inviteCode', isEqualTo: inviteCode)
+        .limit(1)
+        .get();
+    if (query.docs.isNotEmpty) {
+      return Trip.fromMap(query.docs.first.data());
     }
+    return null;
   }
 
   Future<List<Trip>> getUserTrips(String userId) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    return _trips.values
-        .where((t) => t.memberIds.contains(userId))
-        .toList();
+    final query = await _tripsCollection
+        .where('memberIds', arrayContains: userId)
+        .get();
+    return query.docs.map((doc) => Trip.fromMap(doc.data())).toList();
   }
 
   Future<void> updateTrip(Trip trip) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    _trips[trip.id] = trip;
+    await _tripsCollection.doc(trip.id).update(trip.toMap());
   }
 
   Future<void> deleteTrip(String tripId) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    _trips.remove(tripId);
-    _expenses.remove(tripId);
+    // Delete all expenses for this trip first
+    final expensesQuery = await _tripsCollection
+        .doc(tripId)
+        .collection('expenses')
+        .get();
+    for (final doc in expensesQuery.docs) {
+      await doc.reference.delete();
+    }
+    // Delete the trip
+    await _tripsCollection.doc(tripId).delete();
   }
 
   // ============================================================
@@ -59,53 +71,62 @@ class FirebaseService {
   // ============================================================
 
   Future<void> createExpense(String tripId, Expense expense) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    _expenses.putIfAbsent(tripId, () => []);
-    _expenses[tripId]!.add(expense);
+    await _tripsCollection
+        .doc(tripId)
+        .collection('expenses')
+        .doc(expense.id)
+        .set(expense.toMap());
 
     // Update trip's totalSpent and lock roster
-    final trip = _trips[tripId];
+    final trip = await getTrip(tripId);
     if (trip != null) {
-      final totalSpent = _expenses[tripId]!.fold<double>(0, (sum, e) => sum + e.amount);
-      _trips[tripId] = trip.copyWith(
+      final expenses = await getTripExpenses(tripId);
+      final totalSpent = expenses.fold<double>(0, (sum, e) => sum + e.amount);
+      await updateTrip(trip.copyWith(
         totalSpent: totalSpent,
         isRosterLocked: true,
-      );
+      ));
     }
   }
 
   Future<List<Expense>> getTripExpenses(String tripId) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    return _expenses[tripId] ?? [];
+    final query = await _tripsCollection
+        .doc(tripId)
+        .collection('expenses')
+        .orderBy('date', descending: true)
+        .get();
+    return query.docs.map((doc) => Expense.fromMap(doc.data())).toList();
   }
 
   Future<void> updateExpense(String tripId, Expense expense) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    final expenses = _expenses[tripId];
-    if (expenses != null) {
-      final index = expenses.indexWhere((e) => e.id == expense.id);
-      if (index >= 0) {
-        expenses[index] = expense;
-      }
-    }
+    await _tripsCollection
+        .doc(tripId)
+        .collection('expenses')
+        .doc(expense.id)
+        .update(expense.toMap());
 
     // Recalculate total spent
-    final trip = _trips[tripId];
-    if (trip != null && _expenses[tripId] != null) {
-      final totalSpent = _expenses[tripId]!.fold<double>(0, (sum, e) => sum + e.amount);
-      _trips[tripId] = trip.copyWith(totalSpent: totalSpent);
+    final trip = await getTrip(tripId);
+    if (trip != null) {
+      final expenses = await getTripExpenses(tripId);
+      final totalSpent = expenses.fold<double>(0, (sum, e) => sum + e.amount);
+      await updateTrip(trip.copyWith(totalSpent: totalSpent));
     }
   }
 
   Future<void> deleteExpense(String tripId, String expenseId) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    _expenses[tripId]?.removeWhere((e) => e.id == expenseId);
+    await _tripsCollection
+        .doc(tripId)
+        .collection('expenses')
+        .doc(expenseId)
+        .delete();
 
     // Recalculate total spent
-    final trip = _trips[tripId];
+    final trip = await getTrip(tripId);
     if (trip != null) {
-      final totalSpent = _expenses[tripId]?.fold<double>(0, (sum, e) => sum + e.amount) ?? 0;
-      _trips[tripId] = trip.copyWith(totalSpent: totalSpent);
+      final expenses = await getTripExpenses(tripId);
+      final totalSpent = expenses.fold<double>(0, (sum, e) => sum + e.amount);
+      await updateTrip(trip.copyWith(totalSpent: totalSpent));
     }
   }
 
@@ -114,35 +135,45 @@ class FirebaseService {
   // ============================================================
 
   Future<void> createUser(User user) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    _users[user.id] = user;
+    await _usersCollection.doc(user.id).set(user.toMap());
   }
 
   Future<User?> getUser(String userId) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    return _users[userId];
+    final doc = await _usersCollection.doc(userId).get();
+    if (doc.exists && doc.data() != null) {
+      return User.fromMap(doc.data()!);
+    }
+    return null;
   }
 
   Future<List<User>> getUsers(List<String> userIds) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    return userIds
-        .map((id) => _users[id])
-        .whereType<User>()
-        .toList();
+    if (userIds.isEmpty) return [];
+
+    // Firestore 'whereIn' has a limit of 10 items
+    final List<User> users = [];
+    for (var i = 0; i < userIds.length; i += 10) {
+      final batch = userIds.skip(i).take(10).toList();
+      final query = await _usersCollection
+          .where(FieldPath.documentId, whereIn: batch)
+          .get();
+      users.addAll(query.docs.map((doc) => User.fromMap(doc.data())));
+    }
+    return users;
   }
 
   Future<void> updateUser(User user) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    _users[user.id] = user;
+    await _usersCollection.doc(user.id).update(user.toMap());
   }
 
   Future<User?> getUserByEmail(String email) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    try {
-      return _users.values.firstWhere((u) => u.email == email);
-    } catch (_) {
-      return null;
+    final query = await _usersCollection
+        .where('email', isEqualTo: email)
+        .limit(1)
+        .get();
+    if (query.docs.isNotEmpty) {
+      return User.fromMap(query.docs.first.data());
     }
+    return null;
   }
 
   // ============================================================
@@ -155,14 +186,31 @@ class FirebaseService {
     required String toUserId,
     required double amount,
   }) async {
-    await Future.delayed(const Duration(milliseconds: 100));
     final settlementId = '${fromUserId}_$toUserId';
-    _paidSettlements.putIfAbsent(tripId, () => {});
-    _paidSettlements[tripId]![settlementId] = true;
+    await _tripsCollection
+        .doc(tripId)
+        .collection('settlements')
+        .doc(settlementId)
+        .set({
+      'fromUserId': fromUserId,
+      'toUserId': toUserId,
+      'amount': amount,
+      'paid': true,
+      'paidAt': FieldValue.serverTimestamp(),
+    });
   }
 
   Future<Map<String, bool>> getPaidSettlements(String tripId) async {
-    await Future.delayed(const Duration(milliseconds: 100));
-    return _paidSettlements[tripId] ?? {};
+    final query = await _tripsCollection
+        .doc(tripId)
+        .collection('settlements')
+        .where('paid', isEqualTo: true)
+        .get();
+
+    final Map<String, bool> settlements = {};
+    for (final doc in query.docs) {
+      settlements[doc.id] = true;
+    }
+    return settlements;
   }
 }
